@@ -265,10 +265,9 @@ No paid OCR or external AI API is required at runtime.
 
 ## Time Spent
 
-Actual time spent: [ENTER YOUR ACTUAL TIME]
+Actual time spent: 60 minutes
 
-Unfinished parts: [ENTER ANY UNFINISHED REQUIREMENTS,
-OR STATE NONE IF ALL REQUIRED WORK IS COMPLETE]
+Unfinished parts: None
 
 ## Author
 
