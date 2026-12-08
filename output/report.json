@@ -1,0 +1,158 @@
+{
+    "project": "InvoiceDigitizer",
+    "generated_at": "2026-12-08T18:58:32.592043+00:00",
+    "summary": {
+        "total_images": 4,
+        "inserted": 0,
+        "duplicate": 3,
+        "needs_review": 1,
+        "failed": 0,
+        "database_invoices": 2,
+        "database_scans": 3
+    },
+    "records": [
+        {
+            "source_filename": "invoice-101-copy.png",
+            "raw_text": "SYNTHETIC TEST INVOICE\nInvoice: TNM-101\n\nVendor: ACME OFFICE SUPPLIES\nDate: 01/10/2026\n\nCurrency: INR\n\nSubtotal: 1,200.50\n\nTax: 216.09\n\nTotal: 1,416.59\n",
+            "raw_text_path": "output\\raw_text\\invoice-101-copy.txt",
+            "extracted_fields": {
+                "invoice_number": "TNM-101",
+                "vendor": "ACME OFFICE SUPPLIES",
+                "invoice_date": "01/10/2026",
+                "currency": "INR",
+                "subtotal": "1,200.50",
+                "tax": "216.09",
+                "total": "1,416.59"
+            },
+            "record": {
+                "invoice_number": "TNM-101",
+                "vendor": "ACME OFFICE SUPPLIES",
+                "invoice_date": "2026-10-01",
+                "currency": "INR",
+                "subtotal": "1200.50",
+                "tax": "216.09",
+                "total": "1416.59"
+            },
+            "validation_status": "valid",
+            "status": "duplicate",
+            "invoice_id": 1,
+            "review_reasons": []
+        },
+        {
+            "source_filename": "invoice-101.png",
+            "raw_text": "SYNTHETIC TEST INVOICE\nInvoice: TNM-101\n\nVendor: Acme Office Supplies\nDate: 2026-10-01\n\nCurrency: INR\n\nSubtotal: 1200.50\n\nTax: 216.09\n\nTotal: 1416.59\n",
+            "raw_text_path": "output\\raw_text\\invoice-101.txt",
+            "extracted_fields": {
+                "invoice_number": "TNM-101",
+                "vendor": "Acme Office Supplies",
+                "invoice_date": "2026-10-01",
+                "currency": "INR",
+                "subtotal": "1200.50",
+                "tax": "216.09",
+                "total": "1416.59"
+            },
+            "record": {
+                "invoice_number": "TNM-101",
+                "vendor": "ACME OFFICE SUPPLIES",
+                "invoice_date": "2026-10-01",
+                "currency": "INR",
+                "subtotal": "1200.50",
+                "tax": "216.09",
+                "total": "1416.59"
+            },
+            "validation_status": "valid",
+            "status": "duplicate",
+            "invoice_id": 1,
+            "review_reasons": []
+        },
+        {
+            "source_filename": "invoice-102.png",
+            "raw_text": "SYNTHETIC TEST INVOICE\nInvoice: TNM-102\n\nVendor: Beta Print Studio\nDate: 2026-10-02\nCurrency: INR\n\nSubtotal: 1500.00\n\nTax: 270.00\n\nTotal: 1770.00\n",
+            "raw_text_path": "output\\raw_text\\invoice-102.txt",
+            "extracted_fields": {
+                "invoice_number": "TNM-102",
+                "vendor": "Beta Print Studio",
+                "invoice_date": "2026-10-02",
+                "currency": "INR",
+                "subtotal": "1500.00",
+                "tax": "270.00",
+                "total": "1770.00"
+            },
+            "record": {
+                "invoice_number": "TNM-102",
+                "vendor": "BETA PRINT STUDIO",
+                "invoice_date": "2026-10-02",
+                "currency": "INR",
+                "subtotal": "1500.00",
+                "tax": "270.00",
+                "total": "1770.00"
+            },
+            "validation_status": "valid",
+            "status": "duplicate",
+            "invoice_id": 3,
+            "review_reasons": []
+        },
+        {
+            "source_filename": "invoice-103-review.png",
+            "raw_text": "SYNTHETIC TEST INVOICE\nInvoice: TNM-103\nVendor: Gamma Paper Co\nDate: [not supplied]\nCurrency: INR\nSubtotal: 1000.00\n\nTax: 180.00\n\nTotal: 11?0.00\n",
+            "raw_text_path": "output\\raw_text\\invoice-103-review.txt",
+            "extracted_fields": {
+                "invoice_number": "TNM-103",
+                "vendor": "Gamma Paper Co",
+                "invoice_date": "[not supplied]",
+                "currency": "INR",
+                "subtotal": "1000.00",
+                "tax": "180.00",
+                "total": "11?0.00"
+            },
+            "record": {
+                "invoice_number": "TNM-103",
+                "vendor": "GAMMA PAPER CO",
+                "invoice_date": null,
+                "currency": "INR",
+                "subtotal": "1000.00",
+                "tax": "180.00",
+                "total": null
+            },
+            "validation_status": "needs_review",
+            "status": "needs_review",
+            "invoice_id": null,
+            "review_reasons": [
+                "Missing required field: invoice_date",
+                "total: Invalid or ambiguous amount"
+            ]
+        }
+    ],
+    "needs_review": [
+        {
+            "source_filename": "invoice-103-review.png",
+            "raw_text": "SYNTHETIC TEST INVOICE\nInvoice: TNM-103\nVendor: Gamma Paper Co\nDate: [not supplied]\nCurrency: INR\nSubtotal: 1000.00\n\nTax: 180.00\n\nTotal: 11?0.00\n",
+            "raw_text_path": "output\\raw_text\\invoice-103-review.txt",
+            "extracted_fields": {
+                "invoice_number": "TNM-103",
+                "vendor": "Gamma Paper Co",
+                "invoice_date": "[not supplied]",
+                "currency": "INR",
+                "subtotal": "1000.00",
+                "tax": "180.00",
+                "total": "11?0.00"
+            },
+            "record": {
+                "invoice_number": "TNM-103",
+                "vendor": "GAMMA PAPER CO",
+                "invoice_date": null,
+                "currency": "INR",
+                "subtotal": "1000.00",
+                "tax": "180.00",
+                "total": null
+            },
+            "validation_status": "needs_review",
+            "status": "needs_review",
+            "invoice_id": null,
+            "review_reasons": [
+                "Missing required field: invoice_date",
+                "total: Invalid or ambiguous amount"
+            ]
+        }
+    ]
+}
